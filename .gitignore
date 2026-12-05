@@ -1,0 +1,22 @@
+# 인증정보 및 비밀키
+.env
+.env.*
+client_secrets.json
+token.json
+credentials.json
+
+# 데이터베이스
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Python 가상환경 및 캐시
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# 로그 및 임시파일
+*.log
+*.tmp

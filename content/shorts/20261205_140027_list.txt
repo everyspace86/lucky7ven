@@ -1,0 +1,11 @@
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_1.png'
+duration 3
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_2.png'
+duration 3
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_3.png'
+duration 3
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_4.png'
+duration 3
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_5.png'
+duration 3
+file 'C:/AI-Automation/content/shorts/20261205_140027_slide_5.png'
