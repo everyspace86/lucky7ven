@@ -1,0 +1,938 @@
+{
+  "updated_at": "2026-12-05T16:12:18",
+  "total_analyzed": 358,
+  "age_summary": [
+    {
+      "age_group": "10대",
+      "keyword_count": 45,
+      "total_volume": 68120
+    },
+    {
+      "age_group": "20대",
+      "keyword_count": 113,
+      "total_volume": 219340
+    },
+    {
+      "age_group": "30대",
+      "keyword_count": 23,
+      "total_volume": 36760
+    },
+    {
+      "age_group": "40대",
+      "keyword_count": 172,
+      "total_volume": 172180
+    },
+    {
+      "age_group": "50대",
+      "keyword_count": 3,
+      "total_volume": 3910
+    },
+    {
+      "age_group": "60대",
+      "keyword_count": 2,
+      "total_volume": 3600
+    }
+  ],
+  "category_summary": [
+    {
+      "age_group": "50대",
+      "category_name": "연금",
+      "keyword_count": 1,
+      "total_volume": 3550,
+      "avg_priority": 25.56
+    },
+    {
+      "age_group": "60대",
+      "category_name": "연금",
+      "keyword_count": 1,
+      "total_volume": 3550,
+      "avg_priority": 25.56
+    },
+    {
+      "age_group": "10대",
+      "category_name": "애니메이션",
+      "keyword_count": 1,
+      "total_volume": 1780,
+      "avg_priority": 23.4
+    },
+    {
+      "age_group": "40대",
+      "category_name": "자산관리",
+      "keyword_count": 7,
+      "total_volume": 16040,
+      "avg_priority": 22.805714285714284
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "keyword_count": 44,
+      "total_volume": 66340,
+      "avg_priority": 19.66977272727273
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "keyword_count": 75,
+      "total_volume": 183000,
+      "avg_priority": 19.118266666666667
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "keyword_count": 113,
+      "total_volume": 121550,
+      "avg_priority": 18.652920353982303
+    },
+    {
+      "age_group": "30대",
+      "category_name": "부동산",
+      "keyword_count": 4,
+      "total_volume": 18750,
+      "avg_priority": 17.9425
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "keyword_count": 51,
+      "total_volume": 34540,
+      "avg_priority": 17.40450980392157
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "keyword_count": 38,
+      "total_volume": 36340,
+      "avg_priority": 17.12763157894737
+    },
+    {
+      "age_group": "30대",
+      "category_name": "투자",
+      "keyword_count": 19,
+      "total_volume": 18010,
+      "avg_priority": 16.513684210526314
+    },
+    {
+      "age_group": "60대",
+      "category_name": "복지",
+      "keyword_count": 1,
+      "total_volume": 50,
+      "avg_priority": 16.31
+    },
+    {
+      "age_group": "50대",
+      "category_name": "은퇴설계",
+      "keyword_count": 2,
+      "total_volume": 360,
+      "avg_priority": 15.32
+    },
+    {
+      "age_group": "40대",
+      "category_name": "취미",
+      "keyword_count": 1,
+      "total_volume": 50,
+      "avg_priority": 12.23
+    }
+  ],
+  "top_keywords": [
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "국민취업지원제도",
+      "search_volume": 88300,
+      "competition": "중간",
+      "priority_score": 47.48
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "한양사이버대학원",
+      "search_volume": 2960,
+      "competition": "낮음",
+      "priority_score": 39.99
+    },
+    {
+      "age_group": "40대",
+      "category_name": "자산관리",
+      "source_keyword": "로또세금",
+      "search_volume": 9770,
+      "competition": "중간",
+      "priority_score": 38.3
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "국민취업제도",
+      "search_volume": 8490,
+      "competition": "중간",
+      "priority_score": 37.72
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "특수대학원",
+      "search_volume": 1440,
+      "competition": "낮음",
+      "priority_score": 36.38
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "세종사이버대학원",
+      "search_volume": 980,
+      "competition": "낮음",
+      "priority_score": 34.46
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "사업소득계산기",
+      "search_volume": 660,
+      "competition": "낮음",
+      "priority_score": 32.48
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "구인구직사이트",
+      "search_volume": 23280,
+      "competition": "높음",
+      "priority_score": 31.44
+    },
+    {
+      "age_group": "30대",
+      "category_name": "부동산",
+      "source_keyword": "월세세액공제",
+      "search_volume": 18480,
+      "competition": "높음",
+      "priority_score": 30.72
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "비즈니스영어회화",
+      "search_volume": 460,
+      "competition": "낮음",
+      "priority_score": 30.67
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "국비지원교육",
+      "search_volume": 18200,
+      "competition": "높음",
+      "priority_score": 30.67
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어단어",
+      "search_volume": 15820,
+      "competition": "높음",
+      "priority_score": 30.23
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "창업",
+      "search_volume": 12310,
+      "competition": "높음",
+      "priority_score": 29.45
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "재테크방법",
+      "search_volume": 1130,
+      "competition": "중간",
+      "priority_score": 29.31
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "청년창업지원",
+      "search_volume": 1130,
+      "competition": "중간",
+      "priority_score": 29.31
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "취업",
+      "search_volume": 10860,
+      "competition": "높음",
+      "priority_score": 29.06
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "취업정보사이트",
+      "search_volume": 10760,
+      "competition": "높음",
+      "priority_score": 29.03
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "대학원",
+      "search_volume": 10680,
+      "competition": "높음",
+      "priority_score": 29.01
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "미용학원",
+      "search_volume": 10110,
+      "competition": "높음",
+      "priority_score": 28.83
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "무료교육",
+      "search_volume": 310,
+      "competition": "낮음",
+      "priority_score": 28.7
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "스피치학원",
+      "search_volume": 9230,
+      "competition": "높음",
+      "priority_score": 28.55
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "etf투자방법",
+      "search_volume": 8900,
+      "competition": "높음",
+      "priority_score": 28.44
+    },
+    {
+      "age_group": "30대",
+      "category_name": "투자",
+      "source_keyword": "etf투자방법",
+      "search_volume": 8900,
+      "competition": "높음",
+      "priority_score": 28.44
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어회화학원",
+      "search_volume": 8170,
+      "competition": "높음",
+      "priority_score": 28.17
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "영어회화학원",
+      "search_volume": 8170,
+      "competition": "높음",
+      "priority_score": 28.17
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "재테크",
+      "search_volume": 7850,
+      "competition": "높음",
+      "priority_score": 28.04
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어회화추천",
+      "search_volume": 240,
+      "competition": "낮음",
+      "priority_score": 27.42
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "정기적금금리비교",
+      "search_volume": 6250,
+      "competition": "높음",
+      "priority_score": 27.33
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어공부",
+      "search_volume": 6130,
+      "competition": "높음",
+      "priority_score": 27.27
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "일본어공부",
+      "search_volume": 5880,
+      "competition": "높음",
+      "priority_score": 27.14
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "취업사이트",
+      "search_volume": 5660,
+      "competition": "높음",
+      "priority_score": 27.02
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "면접",
+      "search_volume": 5650,
+      "competition": "높음",
+      "priority_score": 27.01
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "보험설계사시험",
+      "search_volume": 4150,
+      "competition": "높음",
+      "priority_score": 26.05
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "3톤미만지게차교육",
+      "search_volume": 4080,
+      "competition": "높음",
+      "priority_score": 26.0
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "투자",
+      "search_volume": 3690,
+      "competition": "높음",
+      "priority_score": 25.68
+    },
+    {
+      "age_group": "30대",
+      "category_name": "투자",
+      "source_keyword": "투자",
+      "search_volume": 3690,
+      "competition": "높음",
+      "priority_score": 25.68
+    },
+    {
+      "age_group": "40대",
+      "category_name": "자산관리",
+      "source_keyword": "자산관리사",
+      "search_volume": 3630,
+      "competition": "높음",
+      "priority_score": 25.63
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "연금저축펀드추천",
+      "search_volume": 3550,
+      "competition": "높음",
+      "priority_score": 25.56
+    },
+    {
+      "age_group": "30대",
+      "category_name": "투자",
+      "source_keyword": "연금저축펀드추천",
+      "search_volume": 3550,
+      "competition": "높음",
+      "priority_score": 25.56
+    },
+    {
+      "age_group": "50대",
+      "category_name": "연금",
+      "source_keyword": "연금저축펀드추천",
+      "search_volume": 3550,
+      "competition": "높음",
+      "priority_score": 25.56
+    },
+    {
+      "age_group": "60대",
+      "category_name": "연금",
+      "source_keyword": "연금저축펀드추천",
+      "search_volume": 3550,
+      "competition": "높음",
+      "priority_score": 25.56
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "교육과정",
+      "search_volume": 3390,
+      "competition": "높음",
+      "priority_score": 25.42
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "소자본창업",
+      "search_volume": 3330,
+      "competition": "높음",
+      "priority_score": 25.36
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "용접학원",
+      "search_volume": 3310,
+      "competition": "높음",
+      "priority_score": 25.34
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "한국진흥교육원",
+      "search_volume": 3140,
+      "competition": "높음",
+      "priority_score": 25.18
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "중장비학원",
+      "search_volume": 2930,
+      "competition": "높음",
+      "priority_score": 24.96
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "자격증시험",
+      "search_volume": 2870,
+      "competition": "높음",
+      "priority_score": 24.9
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "대학원가는법",
+      "search_volume": 2690,
+      "competition": "높음",
+      "priority_score": 24.69
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "프랜차이즈창업",
+      "search_volume": 2670,
+      "competition": "높음",
+      "priority_score": 24.67
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "사이버대학원",
+      "search_volume": 2550,
+      "competition": "높음",
+      "priority_score": 24.53
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "인테리어필름학원",
+      "search_volume": 2530,
+      "competition": "높음",
+      "priority_score": 24.5
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "hsk시험",
+      "search_volume": 2510,
+      "competition": "높음",
+      "priority_score": 24.48
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "대학원등록금",
+      "search_volume": 2460,
+      "competition": "높음",
+      "priority_score": 24.41
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "성인영어회화",
+      "search_volume": 2390,
+      "competition": "높음",
+      "priority_score": 24.32
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어듣기",
+      "search_volume": 2320,
+      "competition": "높음",
+      "priority_score": 24.23
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "면접자기소개",
+      "search_volume": 2140,
+      "competition": "높음",
+      "priority_score": 23.98
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "면접예상질문",
+      "search_volume": 2110,
+      "competition": "높음",
+      "priority_score": 23.93
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "교육기관",
+      "search_volume": 310,
+      "competition": "중간",
+      "priority_score": 23.92
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "실무교육",
+      "search_volume": 310,
+      "competition": "중간",
+      "priority_score": 23.92
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "청년창업",
+      "search_volume": 1930,
+      "competition": "높음",
+      "priority_score": 23.66
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "무인창업",
+      "search_volume": 1860,
+      "competition": "높음",
+      "priority_score": 23.54
+    },
+    {
+      "age_group": "40대",
+      "category_name": "자산관리",
+      "source_keyword": "경기금융컨설팅",
+      "search_volume": 110,
+      "competition": "낮음",
+      "priority_score": 23.52
+    },
+    {
+      "age_group": "10대",
+      "category_name": "애니메이션",
+      "source_keyword": "웹툰학원",
+      "search_volume": 1780,
+      "competition": "높음",
+      "priority_score": 23.4
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "웹툰학원",
+      "search_volume": 1780,
+      "competition": "높음",
+      "priority_score": 23.4
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "경력단절여성취업",
+      "search_volume": 1760,
+      "competition": "높음",
+      "priority_score": 23.37
+    },
+    {
+      "age_group": "40대",
+      "category_name": "자산관리",
+      "source_keyword": "재무설계사",
+      "search_volume": 1700,
+      "competition": "높음",
+      "priority_score": 23.26
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "웅변학원",
+      "search_volume": 1630,
+      "competition": "높음",
+      "priority_score": 23.13
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "여자창업",
+      "search_volume": 1630,
+      "competition": "높음",
+      "priority_score": 23.13
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어회화공부",
+      "search_volume": 1580,
+      "competition": "높음",
+      "priority_score": 23.03
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "집수리교육",
+      "search_volume": 1470,
+      "competition": "높음",
+      "priority_score": 22.8
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "통번역대학원",
+      "search_volume": 1450,
+      "competition": "높음",
+      "priority_score": 22.76
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "건축도장기능사시험",
+      "search_volume": 1440,
+      "competition": "높음",
+      "priority_score": 22.74
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "무인카페창업비용",
+      "search_volume": 1430,
+      "competition": "높음",
+      "priority_score": 22.72
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "건축도장기능사시험일정",
+      "search_volume": 1340,
+      "competition": "높음",
+      "priority_score": 22.52
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "성인스피치학원",
+      "search_volume": 1330,
+      "competition": "높음",
+      "priority_score": 22.49
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "국비교육",
+      "search_volume": 1330,
+      "competition": "높음",
+      "priority_score": 22.49
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "영어인강",
+      "search_volume": 1320,
+      "competition": "높음",
+      "priority_score": 22.47
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "면접준비",
+      "search_volume": 1310,
+      "competition": "높음",
+      "priority_score": 22.44
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "40대취업",
+      "search_volume": 1270,
+      "competition": "높음",
+      "priority_score": 22.35
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "50대취업",
+      "search_volume": 1220,
+      "competition": "높음",
+      "priority_score": 22.22
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "청년취업",
+      "search_volume": 1210,
+      "competition": "높음",
+      "priority_score": 22.2
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "고교위탁교육",
+      "search_volume": 1200,
+      "competition": "높음",
+      "priority_score": 22.17
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "생활영어",
+      "search_volume": 1130,
+      "competition": "높음",
+      "priority_score": 21.98
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "비즈니스영어",
+      "search_volume": 1110,
+      "competition": "높음",
+      "priority_score": 21.93
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "건축도장기능사학원",
+      "search_volume": 1060,
+      "competition": "높음",
+      "priority_score": 21.78
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "취업준비",
+      "search_volume": 1030,
+      "competition": "높음",
+      "priority_score": 21.69
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "국민취업지원",
+      "search_volume": 1030,
+      "competition": "높음",
+      "priority_score": 21.69
+    },
+    {
+      "age_group": "20대",
+      "category_name": "재테크",
+      "source_keyword": "월급쟁이재테크",
+      "search_volume": 1000,
+      "competition": "높음",
+      "priority_score": 21.6
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "성인영어회화학원",
+      "search_volume": 990,
+      "competition": "높음",
+      "priority_score": 21.57
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "직업교육",
+      "search_volume": 990,
+      "competition": "높음",
+      "priority_score": 21.57
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "성인영어회화학원",
+      "search_volume": 990,
+      "competition": "높음",
+      "priority_score": 21.57
+    },
+    {
+      "age_group": "40대",
+      "category_name": "사업",
+      "source_keyword": "프렌차이즈창업",
+      "search_volume": 980,
+      "competition": "높음",
+      "priority_score": 21.54
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "면접질문",
+      "search_volume": 970,
+      "competition": "높음",
+      "priority_score": 21.5
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "온라인교육",
+      "search_volume": 970,
+      "competition": "높음",
+      "priority_score": 21.5
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "통번역학원",
+      "search_volume": 170,
+      "competition": "중간",
+      "priority_score": 21.41
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "자소서컨설팅",
+      "search_volume": 920,
+      "competition": "높음",
+      "priority_score": 21.34
+    },
+    {
+      "age_group": "40대",
+      "category_name": "교육",
+      "source_keyword": "사이버대대학원",
+      "search_volume": 70,
+      "competition": "낮음",
+      "priority_score": 21.26
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "비지니스영어",
+      "search_volume": 890,
+      "competition": "높음",
+      "priority_score": 21.24
+    },
+    {
+      "age_group": "10대",
+      "category_name": "공부",
+      "source_keyword": "지게차실기시험일정",
+      "search_volume": 880,
+      "competition": "높음",
+      "priority_score": 21.2
+    },
+    {
+      "age_group": "20대",
+      "category_name": "취업",
+      "source_keyword": "모의면접",
+      "search_volume": 850,
+      "competition": "높음",
+      "priority_score": 21.09
+    }
+  ]
+}

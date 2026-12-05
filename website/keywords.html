@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky7ven - 키워드 분석</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b1020;
+  color: #f1f5f9;
+  font-family: Arial, sans-serif;
+}
+header {
+  padding: 24px 6%;
+  border-bottom: 1px solid #263247;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header a { color: #a5b4fc; text-decoration: none; }
+main { max-width: 1200px; margin: 40px auto; padding: 0 20px; }
+h1 { font-size: 30px; }
+.muted { color: #94a3b8; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+  margin: 28px 0;
+}
+.card {
+  background: #151e31;
+  border: 1px solid #29364c;
+  border-radius: 12px;
+  padding: 20px;
+}
+.value { font-size: 28px; font-weight: bold; margin-top: 12px; }
+section {
+  background: #151e31;
+  border: 1px solid #29364c;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 22px 0;
+  overflow-x: auto;
+}
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+th, td {
+  padding: 13px 10px;
+  border-bottom: 1px solid #29364c;
+  text-align: left;
+}
+th { color: #a5b4fc; }
+select {
+  padding: 10px;
+  background: #0b1020;
+  color: white;
+  border: 1px solid #475569;
+  border-radius: 6px;
+}
+.status { color: #fbbf24; margin: 16px 0; }
+footer { padding: 30px; text-align: center; color: #64748b; }
+</style>
+</head>
+<body>
+<header>
+  <strong>LUCKY7VEN</strong>
+  <a href="index.html">홈으로 돌아가기</a>
+</header>
+
+<main>
+  <h1>키워드 분석 센터</h1>
+  <p class="muted">네이버 검색 데이터 기반 연령대별 콘텐츠 수요 분석</p>
+
+  <div class="cards">
+    <div class="card">
+      <div class="muted">분석 키워드</div>
+      <div class="value" id="total">-</div>
+    </div>
+    <div class="card">
+      <div class="muted">연령 그룹</div>
+      <div class="value" id="ages">-</div>
+    </div>
+    <div class="card">
+      <div class="muted">분석 카테고리</div>
+      <div class="value" id="categories">-</div>
+    </div>
+  </div>
+
+  <div id="status" class="status">분석 데이터를 불러오는 중입니다.</div>
+
+  <section>
+    <h2>연령대별 분석 현황</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>연령대</th>
+          <th>분석 키워드</th>
+          <th>검색량 합계</th>
+        </tr>
+      </thead>
+      <tbody id="ageTable"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>카테고리별 분석</h2>
+    <label for="ageFilter">연령대 선택 </label>
+    <select id="ageFilter">
+      <option value="전체">전체</option>
+    </select>
+    <table>
+      <thead>
+        <tr>
+          <th>연령대</th>
+          <th>카테고리</th>
+          <th>키워드 수</th>
+          <th>검색량 합계</th>
+          <th>평균 우선순위</th>
+        </tr>
+      </thead>
+      <tbody id="categoryTable"></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>추천 키워드 TOP 100</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>연령대</th>
+          <th>카테고리</th>
+          <th>키워드</th>
+          <th>월간 검색량</th>
+          <th>경쟁도</th>
+          <th>우선순위</th>
+        </tr>
+      </thead>
+      <tbody id="keywordTable"></tbody>
+    </table>
+  </section>
+
+  <p class="muted" id="updated"></p>
+</main>
+
+<footer>LUCKY7VEN · Content Intelligence</footer>
+
+<script>
+let dashboard = null;
+
+function number(value) {
+  return Number(value || 0).toLocaleString("ko-KR");
+}
+
+function renderCategories() {
+  const selected = document.getElementById("ageFilter").value;
+  const filtered = dashboard.category_summary.filter(item =>
+    selected === "전체" || item.age_group === selected
+  );
+
+  document.getElementById("categoryTable").innerHTML =
+    filtered.map(item => `
+      <tr>
+        <td>${item.age_group}</td>
+        <td>${item.category_name}</td>
+        <td>${number(item.keyword_count)}</td>
+        <td>${number(item.total_volume)}</td>
+        <td>${Number(item.avg_priority || 0).toFixed(2)}</td>
+      </tr>
+    `).join("");
+}
+
+async function loadDashboard() {
+  const status = document.getElementById("status");
+
+  try {
+    const response = await fetch("data/keyword_dashboard.json");
+
+    if (!response.ok) {
+      throw new Error("JSON 파일을 찾을 수 없습니다. HTTP " + response.status);
+    }
+
+    dashboard = await response.json();
+
+    document.getElementById("total").textContent =
+      number(dashboard.total_analyzed);
+
+    document.getElementById("ages").textContent =
+      dashboard.age_summary.length + "개";
+
+    document.getElementById("categories").textContent =
+      dashboard.category_summary.length + "개";
+
+    document.getElementById("ageTable").innerHTML =
+      dashboard.age_summary.map(item => `
+        <tr>
+          <td>${item.age_group}</td>
+          <td>${number(item.keyword_count)}</td>
+          <td>${number(item.total_volume)}</td>
+        </tr>
+      `).join("");
+
+    const ages = [...new Set(
+      dashboard.category_summary.map(item => item.age_group)
+    )];
+
+    const filter = document.getElementById("ageFilter");
+    ages.forEach(age => {
+      const option = document.createElement("option");
+      option.value = age;
+      option.textContent = age;
+      filter.appendChild(option);
+    });
+
+    filter.addEventListener("change", renderCategories);
+    renderCategories();
+
+    document.getElementById("keywordTable").innerHTML =
+      dashboard.top_keywords.map(item => `
+        <tr>
+          <td>${item.age_group}</td>
+          <td>${item.category_name}</td>
+          <td>${item.source_keyword}</td>
+          <td>${number(item.search_volume)}</td>
+          <td>${item.competition || "-"}</td>
+          <td>${Number(item.priority_score || 0).toFixed(2)}</td>
+        </tr>
+      `).join("");
+
+    document.getElementById("updated").textContent =
+      "최종 업데이트: " + dashboard.updated_at;
+
+    status.textContent = "분석 데이터 연결 완료";
+    status.style.color = "#4ade80";
+
+  } catch (error) {
+    status.textContent = "데이터 연결 실패: " + error.message;
+    console.error(error);
+  }
+}
+
+loadDashboard();
+</script>
+</body>
+</html>
