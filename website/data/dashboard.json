@@ -1,0 +1,350 @@
+{
+  "updated_at": "2026-12-05 15:51:07",
+  "total_topics": 3000,
+  "age_stats": {
+    "60대": 500,
+    "50대": 500,
+    "40대": 500,
+    "30대": 500,
+    "20대": 500,
+    "10대": 500
+  },
+  "status_stats": {
+    "pending": 2970,
+    "draft": 30
+  },
+  "category_stats": {
+    "60대 / 생활정보": 100,
+    "60대 / 여가": 100,
+    "60대 / 연금": 100,
+    "60대 / 건강": 100,
+    "60대 / 복지": 100,
+    "50대 / 생활정보": 100,
+    "50대 / 여행": 100,
+    "50대 / 건강": 100,
+    "50대 / 연금": 100,
+    "50대 / 은퇴설계": 100,
+    "40대 / 취미": 100,
+    "40대 / 교육": 100,
+    "40대 / 건강": 100,
+    "40대 / 사업": 100,
+    "40대 / 자산관리": 100,
+    "30대 / 투자": 100,
+    "30대 / 건강": 100,
+    "30대 / 육아": 100,
+    "30대 / 부동산": 100,
+    "30대 / 직장": 100,
+    "20대 / IT": 100,
+    "20대 / 연애": 100,
+    "20대 / 여행": 100,
+    "20대 / 재테크": 100,
+    "20대 / 취업": 100,
+    "10대 / 공부": 100,
+    "10대 / 패션": 100,
+    "10대 / 음악": 100,
+    "10대 / 애니메이션": 100,
+    "10대 / 게임": 100
+  },
+  "recent_topics": [
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 한 달 실천 계획",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 한 달 실천 계획",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 한 달 실천 계획",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 한 달 실천 계획",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 한 달 실천 계획 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 일상에서 활용하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 일상에서 활용하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 일상에서 활용하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 일상에서 활용하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 일상에서 활용하는 방법 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 주의해야 할 사항",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 주의해야 할 사항",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 주의해야 할 사항",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 주의해야 할 사항",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 주의해야 할 사항 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 효율적인 활용 전략",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 효율적인 활용 전략",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 효율적인 활용 전략",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 효율적인 활용 전략",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 효율적인 활용 전략 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 유지관리 및 관리 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 유지관리 및 관리 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 유지관리 및 관리 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 유지관리 및 관리 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 유지관리 및 관리 방법 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 문제 발생 시 해결 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 문제 발생 시 해결 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 문제 발생 시 해결 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 문제 발생 시 해결 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 문제 발생 시 해결 방법 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 시간을 절약하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 시간을 절약하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 시간을 절약하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 시간을 절약하는 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 시간을 절약하는 방법 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 최근 변화와 주요 동향",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 최근 변화와 주요 동향",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 최근 변화와 주요 동향",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 최근 변화와 주요 동향",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 최근 변화와 주요 동향 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 실제 사례와 활용 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 실제 사례와 활용 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 실제 사례와 활용 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 실제 사례와 활용 방법",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실제 사례와 활용 방법 완벽 가이드",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "알아두면 유용한 생활정보 유형별 비교 분석",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 실전 활용을 위한 유형별 비교 분석",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보를 알아볼 때 필요한 유형별 비교 분석",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "처음 시작하는 생활정보, 유형별 비교 분석",
+      "status": "pending"
+    },
+    {
+      "age": "60대",
+      "category": "생활정보",
+      "title": "생활정보 유형별 비교 분석 완벽 가이드",
+      "status": "pending"
+    }
+  ]
+}
