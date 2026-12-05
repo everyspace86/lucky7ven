@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lucky7ven | AI Business Dashboard</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b1020;color:#e5e7eb;font-family:Arial,sans-serif}
+.layout{display:flex;min-height:100vh}
+.sidebar{width:230px;background:#111827;padding:25px 18px}
+.logo{font-size:23px;font-weight:bold;color:#60a5fa;margin-bottom:35px}
+.menu{display:block;padding:13px;margin:7px 0;color:#cbd5e1;text-decoration:none;border-radius:8px}
+.menu.active,.menu:hover{background:#263449;color:white}
+main{flex:1;padding:30px;min-width:0}
+.header{display:flex;justify-content:space-between;align-items:center;gap:15px;margin-bottom:28px}
+h1{font-size:25px;margin:0}
+.muted{color:#94a3b8;font-size:13px}
+.status{color:#4ade80}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(140px,1fr));gap:16px}
+.card{background:#151e30;border:1px solid #29364b;border-radius:13px;padding:20px}
+.card h3{font-size:13px;color:#94a3b8;font-weight:normal}
+.value{font-size:27px;font-weight:bold;margin-top:12px}
+.section{margin-top:25px}
+.section h2{font-size:18px}
+.panel{background:#151e30;border:1px solid #29364b;border-radius:13px;padding:20px;overflow:auto}
+table{width:100%;border-collapse:collapse;min-width:350px}
+th,td{text-align:left;padding:13px;border-bottom:1px solid #29364b}
+th{color:#94a3b8;font-size:12px}
+button{background:#2563eb;border:0;color:white;padding:10px 15px;border-radius:7px;cursor:pointer}
+.error{color:#f87171}
+@media(max-width:850px){
+.layout{display:block}
+.sidebar{width:100%;padding:15px}
+.sidebar nav{display:flex;flex-wrap:wrap}
+.logo{margin-bottom:10px}
+main{padding:18px}
+.cards{grid-template-columns:repeat(2,minmax(120px,1fr))}
+}
+@media(max-width:450px){.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+<div class="logo">LUCKY7VEN</div>
+<nav>
+<a class="menu active" href="admin.html">종합 현황</a>
+<a class="menu" href="keywords.html">키워드 분석</a>
+<a class="menu" href="index.html">메인 홈페이지</a>
+<a class="menu" href="about.html">서비스 소개</a>
+</nav>
+</aside>
+
+<main>
+<div class="header">
+<div>
+<h1>AI Business Dashboard</h1>
+<p class="muted">Lucky7ven 통합 운영 관리</p>
+</div>
+<button onclick="loadDashboard()">데이터 새로고침</button>
+</div>
+
+<div id="status" class="muted">데이터 불러오는 중...</div>
+
+<section class="cards">
+<div class="card">
+<h3>전체 데이터</h3>
+<div class="value" id="totalRecords">-</div>
+</div>
+<div class="card">
+<h3>DB 테이블</h3>
+<div class="value" id="tableCount">-</div>
+</div>
+<div class="card">
+<h3>DB 무결성</h3>
+<div class="value" id="integrity">-</div>
+</div>
+<div class="card">
+<h3>최근 데이터 갱신</h3>
+<div class="value" id="updated" style="font-size:15px">-</div>
+</div>
+</section>
+
+<section class="section">
+<h2>데이터베이스 테이블 현황</h2>
+<div class="panel">
+<table>
+<thead><tr><th>테이블명</th><th>데이터 건수</th></tr></thead>
+<tbody id="tableRows">
+<tr><td colspan="2">데이터 대기 중</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="section">
+<h2>시스템 운영 상태</h2>
+<div class="panel">
+<p>데이터 공급 엔진: <span class="status" id="engineStatus">확인 중</span></p>
+<p>데이터 연결: <span id="connectionStatus">확인 중</span></p>
+<p class="muted">광고 수익, 조회수, 전환율은 실제 플랫폼 데이터 연결 후 표시됩니다.</p>
+</div>
+</section>
+</main>
+</div>
+
+<script>
+async function loadDashboard(){
+const status=document.getElementById("status");
+status.textContent="데이터 불러오는 중...";
+
+try{
+const response=await fetch("./data/dashboard.json?ts="+Date.now());
+if(!response.ok) throw new Error("HTTP "+response.status);
+
+const data=await response.json();
+
+document.getElementById("totalRecords").textContent=
+Number(data.database.total_records||0).toLocaleString();
+
+document.getElementById("tableCount").textContent=
+Number(data.database.table_count||0).toLocaleString();
+
+const integrity=document.getElementById("integrity");
+integrity.textContent=data.database.integrity||"확인 불가";
+integrity.style.color=data.database.integrity==="ok"?"#4ade80":"#f87171";
+
+document.getElementById("updated").textContent=
+data.generated_at ? new Date(data.generated_at).toLocaleString("ko-KR") : "-";
+
+const rows=document.getElementById("tableRows");
+rows.replaceChildren();
+
+(data.tables||[]).forEach(item=>{
+const tr=document.createElement("tr");
+const name=document.createElement("td");
+const count=document.createElement("td");
+name.textContent=item.name;
+count.textContent=Number(item.records||0).toLocaleString();
+tr.append(name,count);
+rows.appendChild(tr);
+});
+
+document.getElementById("engineStatus").textContent="정상 응답";
+document.getElementById("connectionStatus").textContent="연결 성공";
+status.textContent="데이터 갱신 완료";
+status.className="status";
+
+}catch(error){
+status.textContent="데이터 연결 실패: "+error.message;
+status.className="error";
+document.getElementById("engineStatus").textContent="확인 필요";
+document.getElementById("connectionStatus").textContent="연결 실패";
+}
+}
+
+loadDashboard();
+</script>
+</body>
+</html>
